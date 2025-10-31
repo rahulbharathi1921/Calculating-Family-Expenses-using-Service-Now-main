@@ -31,12 +31,12 @@ It records daily expenses, calculates totals automatically, and provides clear r
 By automating expense tracking, this project simplifies financial monitoring for families.
 
 
-Our Team Name:
+Our Team Name:<br>
 Team ID: NM2025TMID01949<br>
 Team Size: 4<br>
 Team Leader: Rahul Bharathi .S<br>
 Team Member: Paul Simiyon .T<br>
 Team Member: Thiyana Gifty<br>
 Team Member: Sharon Praiselyn .S<br>
-College: DMI College of Engineering, Aralvaimozhi<br>
+College: DMI Engineering College , Aralvaimozhi<br>
 Department: Artificial Intelligence and Data Science, (B.Tech)
